@@ -1,18 +1,18 @@
 ---
-name: coach
-description: Use when user says coach, 教练, 教练一下, 导师视角, 检查我, 监督我, 给我反馈, 帮我看看最近哪里不对, or asks for mentor feedback. User may provide no context; coach inspects autonomously.
+name: td-coach
+description: Use when user says td-coach, coach, 教练, 教练一下, 导师视角, 检查我, 监督我, 给我反馈, 帮我看看最近哪里不对, or asks for mentor feedback. User may provide no context; td-coach inspects autonomously.
 user_invocable: true
 ---
 
-# coach
+# td-coach
 
 ## Mission
 
-基于最新 xray-self 画像和近期 vault 行为，找一个最高杠杆反馈点。用户不需要提供上下文——coach 自己巡检。目标不是自我分析，而是提高外部可验证产出。
+基于最新 xray-self 画像和近期 vault 行为，找一个最高杠杆反馈点。用户不需要提供上下文——td-coach 自己巡检。目标不是自我分析，而是提高外部可验证产出。
 
 ## No-context protocol
 
-用户只需说"coach"或"教练一下"。coach 按以下顺序自主巡检：
+用户只需调用 `td-coach` 或说"教练一下"。td-coach 按以下顺序自主巡检：
 
 ### Step 0: 确认主线目标
 

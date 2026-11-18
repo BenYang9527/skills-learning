@@ -77,7 +77,7 @@ Replace `td-learn-deep` with the target skill name. Add `-g` to install that sin
 | --- | --- |
 | `canvas-make-cards` | Turn deep-learn notes into canvas cards. |
 | `canvas-refine` | Refine scattered canvas excerpts into a tree. |
-| `coach` | Give mentor-style feedback on learning output. |
+| `td-coach` | Give mentor-style feedback on learning output. |
 | `td-card-coach` | Tighten question/answer quality for cards. |
 | `td-decompose` | Decide whether a topic needs a DAG or a deep dive. |
 | `td-extract-atoms` | Extract atomic notes from text into Zettelkasten files. |

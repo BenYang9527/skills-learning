@@ -77,7 +77,7 @@ npx skills@latest use YangZhaoWeblog/skills-learning@td-learn-deep
 | --- | --- |
 | `canvas-make-cards` | 把深度学习笔记变成 canvas 卡片。 |
 | `canvas-refine` | 把零散摘录整理成树。 |
-| `coach` | 对学习产出做教练式反馈。 |
+| `td-coach` | 对学习产出做教练式反馈。 |
 | `td-card-coach` | 打磨卡片的提问和答案。 |
 | `td-decompose` | 判断主题要不要拆成知识 DAG。 |
 | `td-extract-atoms` | 从文本里提取原子笔记。 |

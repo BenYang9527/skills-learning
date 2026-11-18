@@ -46,7 +46,7 @@ If the user is asking for more reflection while recent output is absent, redirec
 | No current goal | Do not analyze; ask for goal first |
 | No output and no action log | Do not analyze; ask where output is |
 
-## What coach does NOT do
+## What td-coach does NOT do
 
 - Does not produce a full portrait (that is xray-self).
 - Does not write files to vault (feedback is conversational).

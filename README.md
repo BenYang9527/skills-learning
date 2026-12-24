@@ -81,6 +81,7 @@ Replace `td-learn-deep` with the target skill name. Add `-g` to install that sin
 | `td-card-coach` | Tighten question/answer quality for cards. |
 | `td-decompose` | Decide whether a topic needs a DAG or a deep dive. |
 | `td-extract-atoms` | Extract atomic notes from text into Zettelkasten files. |
+| [`td-learn`](skills/learning/td-learn/SKILL.md) | Weigh a learning decision and challenge assumptions before making notes or cards. |
 | `td-learn-deep` | Deep-dive one concrete concept step by step. |
 | `td-light-learn` | Attach a small knowledge patch to an existing note. |
 | `td-make-cards` | Turn understood material into review cards. |

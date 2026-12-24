@@ -81,6 +81,7 @@ npx skills@latest use YangZhaoWeblog/skills-learning@td-learn-deep
 | `td-card-coach` | 打磨卡片的提问和答案。 |
 | `td-decompose` | 判断主题要不要拆成知识 DAG。 |
 | `td-extract-atoms` | 从文本里提取原子笔记。 |
+| [`td-learn`](skills/learning/td-learn/SKILL.md) | 讨论拿不准的学习取舍，判断资料值得加工到哪一步。 |
 | `td-learn-deep` | 对一个具体概念做深挖。 |
 | `td-light-learn` | 给已有笔记补一个小知识点。 |
 | `td-make-cards` | 把已理解的内容转成复习卡片。 |

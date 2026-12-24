@@ -1,0 +1,4 @@
+interface:
+  display_name: "td-learn"
+  short_description: "Challenge a study choice and decide what is worth doing next"
+  default_prompt: "Use $td-learn to challenge my reasoning about what to do with this material. Discuss one decision at a time in my language."

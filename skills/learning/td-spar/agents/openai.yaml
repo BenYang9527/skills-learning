@@ -1,0 +1,6 @@
+interface:
+  display_name: "td-spar"
+  short_description: "Talk through one learning decision and challenge assumptions"
+  default_prompt: "Use $td-spar to help me think through one learning decision in my language."
+policy:
+  allow_implicit_invocation: false

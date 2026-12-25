@@ -81,10 +81,10 @@ Replace `td-learn-deep` with the target skill name. Add `-g` to install that sin
 | `td-card-coach` | Tighten question/answer quality for cards. |
 | `td-decompose` | Decide whether a topic needs a DAG or a deep dive. |
 | `td-extract-atoms` | Extract atomic notes from text into Zettelkasten files. |
-| [`td-learn`](skills/learning/td-learn/SKILL.md) | Weigh a learning decision and challenge assumptions before making notes or cards. |
 | `td-learn-deep` | Deep-dive one concrete concept step by step. |
 | `td-light-learn` | Attach a small knowledge patch to an existing note. |
 | `td-make-cards` | Turn understood material into review cards. |
+| [`td-spar`](skills/learning/td-spar/SKILL.md) | Call `$td-spar` explicitly to talk through one learning decision at a time. |
 | `td-synthesize` | Build a MOC by connecting learned concepts. |
 | `weread-skills` | Search books, shelves, notes, reviews, and stats. |
 | `weread-sync` | Sync WeRead highlights into Obsidian. |

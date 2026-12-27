@@ -1,7 +1,8 @@
 ---
 name: xray-self
 description: Scan an Obsidian vault and write a concise, evidence-led self portrait centered on the highest-leverage next decision, including the relevant ability circle and bottleneck. Use when the user says xray-self, 自我透视, vault 自画像, 隐藏模式, 给我做画像, 自我诊断, 体检, or asks to inspect long-term knowledge/work patterns across an Obsidian vault.
-user_invocable: true
+metadata:
+  user_invocable: "true"
 ---
 
 # xray-self
@@ -12,16 +13,17 @@ user_invocable: true
 
 ## Operating rules
 
-- 默认扫描当前 vault：`/Users/yangzhao/Documents/MyDigitalGarden`。
+- 在用户指定的 Vault 或当前 Vault 中工作。
 - 优先使用 Obsidian CLI；CLI 不足时用 Glob/Grep/Read/Bash 读只读信息。
-- 输出写入：`2.工作稿/个人规划/xray-self/自画像-{YYYY-MM-DD}.md`。
-- 必须创建/更新一份画像文件；不要只在终端口头总结。
+- 遵循当前 Vault 的归档规则。若有 `harness/vault-structure.md`，先读「个人战略与分析快照」。优先在已有个人规划时间线的相应年份追加日期小节，保留旧快照和链接。未指定去处且找不到唯一档案时，先在对话中展示并询问归属，不自行新建文件。追加时只取模板正文，标题随所在章节降级，不插入文件级 frontmatter。
 - 不做心理/医学诊断，不把人格标签当结论。
 - 默认是**决策画像**：1 个主判断、最多 3 条决定性证据、1 个能力圈、1 个关键缺口、1-2 个行动。用户明确要“完整画像 / 全景画像”时，才可写最多 3 个相互独立的判断。
 - 完成五层扫描不等于把五层都写进正文。只输出会改变主判断、能力圈或行动的证据；原始统计留在扫描过程。
 - 不把单一信号写成刺痛；刺痛至少需要两个独立信号，并且只能说明“若不处理的代价”，不得重述主判断。
 - 不把推测写成事实；所有深层判断都标 `[推测]`。
 - 每个核心结论必须写：证据、置信度、可推翻条件。
+
+- 先用本期事实独立形成判断，再阅读旧画像作比较。区分本人陈述、观察事实和 AI 推断。
 
 ## Scan method
 
@@ -68,4 +70,4 @@ user_invocable: true
 - [ ] 明确区分 `[确定]` / `[较确定]` / `[推测]`，且每个判断有可推翻条件。
 - [ ] 刺痛由两条独立信号支撑，且新增的是代价而非重复。
 - [ ] 能力圈说明本轮可调用的能力与边界。
-- [ ] 画像已写入 vault 指定路径。
+- [ ] 已核对新增章节、原文与引用，或明确说明未写入的原因。

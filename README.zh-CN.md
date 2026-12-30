@@ -75,17 +75,12 @@ npx skills@latest use YangZhaoWeblog/skills-learning@td-learn-deep
 
 | Skill | 作用 |
 | --- | --- |
-| `canvas-make-cards` | 把深度学习笔记变成 canvas 卡片。 |
-| `canvas-refine` | 把零散摘录整理成树。 |
-| `td-coach` | 对学习产出做教练式反馈。 |
-| `td-card-coach` | 打磨卡片的提问和答案。 |
-| `td-decompose` | 判断主题要不要拆成知识 DAG。 |
+| `td-decompose` | 默认给出学习主干和实践起点，按需展开知识地图。 |
 | `td-extract-atoms` | 从文本里提取原子笔记。 |
 | `td-learn-deep` | 对一个具体概念做深挖。 |
 | `td-light-learn` | 给已有笔记补一个小知识点。 |
-| `td-make-cards` | 把已理解的内容转成复习卡片。 |
+| `td-make-cards` | 制作新卡，审查、去重和优化已有卡片。 |
 | [`td-spar`](skills/learning/td-spar/SKILL.md) | 主动调用 `$td-spar`，一次聊清一个学习取舍，最终由你决定。 |
-| `td-synthesize` | 把多个概念缝成一张 MOC。 |
 | `weread-skills` | 搜书、书架、笔记、书评和统计。 |
 | `weread-sync` | 把微信读书划线同步到 Obsidian。 |
 | `xray-self` | 透视长期知识和工作模式。 |

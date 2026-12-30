@@ -4,19 +4,25 @@
     {
       "id": 1,
       "prompt": "我想系统学习分布式系统，帮我 decompose 一下",
-      "expected_output": "DAG with ≤15 nodes covering core distributed systems concepts (CAP, consensus, replication, etc.), with entry points, hub nodes marked, five-dimension assessments, and learning strategy suggestions",
+      "expected_output": "根据已有基础仅列必要主干、一次实践和验证标准；不展开旁支、评分或完整 DAG。",
       "files": []
     },
     {
       "id": 2,
       "prompt": "decompose 密码学，我有一些基础，学过对称加密和哈希",
-      "expected_output": "DAG focusing on public-key cryptography, digital signatures, key exchange etc., with user's existing knowledge reflected in '当前距离' assessments, fewer entry-level nodes since user has basics",
+      "expected_output": "根据已有基础仅列必要主干、一次实践和验证标准；不展开旁支、评分或完整 DAG。",
       "files": []
     },
     {
       "id": 3,
       "prompt": "我要学机器学习入门，帮我规划学习路径",
-      "expected_output": "DAG covering ML fundamentals (linear regression, gradient descent, neural networks, etc.), reasonable five-dimension assessments, mix of red/yellow/green strategy suggestions",
+      "expected_output": "根据已有基础仅列必要主干、一次实践和验证标准；不展开旁支、评分或完整 DAG。",
+      "files": []
+    },
+    {
+      "id": 4,
+      "prompt": "给我完整的数据库索引知识 DAG，详细展开。",
+      "expected_output": "进入详细模式，展示真实依赖。",
       "files": []
     }
   ]
